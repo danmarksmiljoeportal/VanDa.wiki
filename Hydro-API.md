@@ -17,6 +17,8 @@ The following claims are necessary, to authenticate and authorize with the Hydro
 
 | Type | Usage |
 | ------ | ------ |
+| sub | Unique identifier for the caller |
+| name | Name identifying the caller |
 | vat | The organizational context |
 | role | `miljoe_vanda_write`, `miljoe_vanda_operator`, or `miljoe_vanda_admin` |
 
@@ -27,11 +29,6 @@ The following claims are necessary, to authenticate and authorize with the Hydro
 | TEST | https://log-in.test.miljoeportal.dk | https://vandah.test.miljoeportal.dk/api/ | https://vandah.test.miljoeportal.dk/api/swagger/index.html | Internal test environment |
 | DEMO | https://log-in.test.miljoeportal.dk | https://vandah.demo.miljoeportal.dk/api/ | https://vandah.demo.miljoeportal.dk/api/swagger/index.html | External test environment. E.g. for operators to test integrations. |
 | PROD | https://log-in.miljoeportal.dk | https://vandah.miljoeportal.dk/api/ | https://miljoeportal.dk/api/swagger/index.html | Used for production |
-
-# Getting Started
-
-1. Get client credentials from DMP Support (support@mlijoeportal.dk) to authenticate with the endpoint. Authorization code flow is also supported.
-1. 
 
 # Use Cases
 The Swagger endpoint describes the purpose of each methods in the Hydro API. The following details specific, common use cases for the Hydro API.
