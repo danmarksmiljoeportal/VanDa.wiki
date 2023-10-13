@@ -40,6 +40,7 @@ It supports several query parameters to filter the returned list. See swagger fo
 
 **Required Roles** `miljoe_vanda_admin` or `miljoe_vanda_operator`
 
+### Request
 A station is created with the following request object. 
 
 ```json
