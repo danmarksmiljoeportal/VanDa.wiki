@@ -233,6 +233,19 @@ If attempting to batch update multiple `Measurements`, and several measurementDa
 ### Response
 Same response object as for creating `Measurements`.
 
+# Errors 
+The Hydro API follows standard conventions for setting HTTP codes according to result.
+
+In general, there are three status code ranges you can expect:
+- `2xx` status means success
+- `4xx` errors relate to the provided information. E.g. lack of access (roles) or bad data.
+- `5xx` errors are typically internal server errors. Something that causes a transaction to fail.
+
+
+Methods that take a list as input are indicated with a plural **s** in the name, e.g. `POST /measurements`. These methods will return a response object with information about which list items could be processed, and which could not. In these cases, the API will return status 200 because the transaction as defined succeeded, but several list items may still have failed to commit.
+
+See a detailed description of this response object in `POST /measureemnts`.
+
 # Mapping Between Examination, Parameter, and Unit
 
 | ExaminationType (SC1101) | Parameter (SC1008)  | Unit (SC1009) |  Min   |  Max   | Decimals |
