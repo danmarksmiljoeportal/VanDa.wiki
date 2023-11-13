@@ -273,6 +273,10 @@ See a detailed description of this response object in `POST /measureemnts`.
 
 **Station** An observable location. A `Station` has a geographic location (x and y coordinate), and one or two `Measurement Points` where `Measurements` are taken.
 
+**Station Owner** Is the `Organization` that owns a `Station`. This `Organisation` is implicitly the `Data Owner` for all `Measurement` registered on the `Station`.
+
+**Operator** Is an `Organization` that creates `measurements` on behalf of an `Station Owner`. `Operator` and `Station Owner` cannot be the same `Organization` (CVR). If `Station Owner` itself creates the `Measurements` on a `Station`, then the `Station` does not have an `Operator`, and the field is empty.
+
 **Measurement Point** The specific place, on a `Station` where `Measurements are taken. A `Measurement Point` has its own geographic location, for its specific place.
 
 **Logger** Used to collect `Measurements`.
@@ -282,4 +286,3 @@ See a detailed description of this response object in `POST /measureemnts`.
 **Measurement** is taken, when a `Result` is collected. A `Measurement` has a `Result` value, and associated metadata, including `Parameter` and `Unit.
 
 **Result** The meaured value of a `Measurement`.
-
