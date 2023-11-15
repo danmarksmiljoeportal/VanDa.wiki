@@ -80,7 +80,7 @@ A station is created with the following request object.
 
 **location** of the station. Must be provided as x, and y coordinates in UTM ETRS89 32N.
 
-**waterAreaNr** reference to the water area number where the `Station` is located.
+**waterAreaNr** reference to the water area number where the `Station` is located. The field is mandatory. If the `waterAreaNr` is unknown, set the value to 77000000.
 
 **measurementPointTypeSc** stancode list SC1002 item reference to the type of `Measurement Point` location. 
    - **IF** Station.LocationType != "Pumpestation" (SC1002:22) **THEN** must select MeasurementLocationType to use for the MeasurementPoint, that is created. Valid options are {"Ej Oplyst" (SC1002:0),"Vandløb" (SC1002:1), "Sø" (SC1002:2), "Dræn" (SC1002:5)}
