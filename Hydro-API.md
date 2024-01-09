@@ -252,6 +252,9 @@ See a detailed description of this response object in `POST /measureemnts`.
 | Water Level (25)  | Water Level (1233)  |    cm (19)    | -1.500 | 10.000 |    1     |
 |     Water Flow (27)      |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |
 | Measured Water Flow (24) |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |
+| Oxygen (28) |  Oxygen (50)  |  mg/l (1)   |   0    |   -    |    1     |
+| Temperature (29) |  Temperature (1154)  |  Grader C (29)   |   -20    |   50    |    1     |
+| Groundwater Level Field Measurement (30) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |
 
 # Mapping Between Examination and Reason
 
