@@ -259,18 +259,26 @@ See a detailed description of this response object in `POST /measureemnts`.
 
 # Mapping Between Examination and Reason
 
-| Item | Reason      | Elevation Level (21) | Scale Pole Level (22) | Measured Water Flow (24) | Water Level (25) | Waterflow (27) |
-|:----:| ----------- |:--------------------:|:---------------------:|:------------------------:|:----------------:|:--------------:|
-|  0   | Ej oplyst   |                      |                       |                          |                  |                |
-|  1   | Migreret    |          X           |           X           |            X             |        X         |                |
-|  2   | Ny skalapæl |          X           |                       |                          |                  |                |
-|  3   | Kotekontrol |          X           |                       |                          |                  |                |
-|  4   | Estimeret   |          X           |           X           |            X             |        X         |                |
-|  5   | Måling      |                      |           X           |                          |        X         |                |
-|  6   | Stangmåling |                      |                       |            X             |                  |                |
-|  7   | Vademåling  |                      |                       |            X             |                  |                |
-|  8   | Dronebåd    |                      |                       |            X             |                  |                |
-|  9   | Opspænding  |                      |                       |            X             |                  |                |
+| Item | Reason | Elevation Level (21) | Scale Pole Level (22) | Measured Water Flow (24) | Water Level (25) | Waterflow (27) | Oxygen (28) | Temp<br>(29) | Groundwater Level Measured (30) | Groundwater Level (31) |
+| :--: | ---- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| 0 | Ej oplyst |  |  |  |  |  | X | X | X | X |
+| 1 | Migreret | X | X | X | X |  | X | X |  |  |
+| 2 | Ny skalapæl | X |  |  |  |  | X | X |  |  |
+| 3 | Kotekontrol | X |  |  |  |  | X | X |  |  |
+| 4 | Estimeret | X | X | X | X |  | X | X |  |  |
+| 5 | Måling |  | X |  | X |  | X | X |  |  |
+| 6 | Stangmåling |  |  | X |  |  | X | X |  |  |
+| 7 | Vademåling |  |  | X |  |  | X | X |  |  |
+| 8 | Dronebåd |  |  | X |  |  | X | X |  |  |
+| 9 | Opspænding |  |  | X |  |  | X | X |  |  |
+| 10 | Litermål |  |  |  |  |  | X | X |  |  |
+| 11 | Skønnet vandføring |  |  |  |  |  | X | X |  |  |
+| 12 | Section by section |  |  |  |  |  | X | X |  |  |
+| 13 | Rørmåling |  |  |  |  |  | X | X |  |  |
+| 14 | Flyder |  |  |  |  |  | X | X | X | X |
+| 15 | Fløjte |  |  |  |  |  | X | X | X | X |
+| 16 | Manometer |  |  |  |  |  | X | X | X | X |
+| 17 | Nedstik |  |  |  |  |  | X | X | X | X |
 
 
 # Defined Concepts
