@@ -144,7 +144,7 @@ Measuremenst are added to a station with the following request object.
 **transactionBased** determines how a batch should be comitted. Individually (false) or together (true). If creating 10 measurements, setting transactionBased=true, and one measurement in the batch cannot commit, then the whole batch is rejected. Setting transactionBased=false, and only the single measurement is rejected.
 
 **measurements** a list of `Measurement` to create.
-   - **measurementDateTime** the date and time of the measurement. Must be provided as a datetime offset.
+   - **measurementDateTime** the date and time of the measurement. Must be provided as a datetime offset. Must be defined without second component as an UTC timestamp in the RFC 3339 date+time format. For example '2023-09-21T14:34Z'
    - **result** the date and time of the measurement. Must be provided as a datetime offset.
    - **reasonCodeSc** stancode list SC1188 item reference to the `Activity` this `Result` relates to. Valid options, depend on the type of `Examination`. See later section.
 
@@ -223,7 +223,7 @@ If attempting to batch update multiple `Measurements`, and several measurementDa
 **examinationTypeSc** the type of `Examination`, this `Measurement` is about, since there can be multiple different `Examinations` on a `Measurement Point`.
 
 **results** a list of `Result` values to update.
-   - **measurementDateTime** of the `Result` value. This will be rounded to nearest minute and used as compound key together with {station, measurement point, examination type} to identify the `Measurement` to update the `Result` on. _Note_ that this must be the date time of the `Measurement` to update. Not the `created date` of the `Result` value to update.
+   - **measurementDateTime** of the `Result` value. This will be rounded to nearest minute and used as compound key together with {station, measurement point, examination type} to identify the `Measurement` to update the `Result` on. _Note_ that this must be the date time of the `Measurement` to update. Not the `created date` of the `Result` value to update. Must be defined without second component as an UTC timestamp in the RFC 3339 date+time format. For example '2023-09-21T14:34Z'
    - **result** the new value. The update will be ignored, if it is identical to the existing result. _Note_ that result values are rounded, when they are stored, and identity is compared using rounded values.
    - **reasonCodeSc** stancode list SC1188 item reference to the `Activity` this `Result` relates to. Valid options, depend on the type of `Examination`. See later section.
 
