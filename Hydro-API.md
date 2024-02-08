@@ -28,7 +28,7 @@ The following claims are necessary, to authenticate and authorize with the Hydro
 | ------ | ------ | ------ | ----- | ----- |
 | TEST | https://log-in.test.miljoeportal.dk | https://vandah.test.miljoeportal.dk/api/ | https://vandah.test.miljoeportal.dk/api/swagger/index.html | Internal test environment |
 | DEMO | https://log-in.test.miljoeportal.dk | https://vandah.demo.miljoeportal.dk/api/ | https://vandah.demo.miljoeportal.dk/api/swagger/index.html | External test environment. E.g. for operators to test integrations. |
-| PROD | https://log-in.miljoeportal.dk | https://vandah.miljoeportal.dk/api/ | https://miljoeportal.dk/api/swagger/index.html | Used for production |
+| PROD | https://log-in.miljoeportal.dk | https://vandah.miljoeportal.dk/api/ | https://vandah.miljoeportal.dk/api/swagger/index.html | Used for production |
 
 # Use Cases
 The Swagger endpoint describes the purpose of each methods in the Hydro API. The following details specific, common use cases for the Hydro API.
@@ -247,7 +247,7 @@ See a detailed description of this response object in `POST /measureemnts`.
 
 | ExaminationType (SC1101) | Parameter (SC1008)  | Unit (SC1009) |  Min   |  Max   | Decimals |
 |:------------------------:|:-------------------:|:-------------:|:------:|:------:|:--------:|
-|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  100   |    3     |
+|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  170   |    3     |
 |  Scale Pole Level (22)   | Water Level  (1233) |    cm (19)    | -1.500 | 10.000 |    1     |
 | Water Level (25)  | Water Level (1233)  |    cm (19)    | -1.500 | 10.000 |    1     |
 |     Water Flow (27)      |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |
