@@ -3,7 +3,7 @@ Measurements are provided through an [API](Hydro-API) and as a change feed throu
 
 This page describes the Event Hub.
 
-An event hub allows the caller to listen to changes in measurements.
+An event hub allows the caller to listen to additions, deletions and changes of measurements as a stream of events.
 
 # Endpoint, Authentication & Authorization
 To get access to the event hub the following is needed
