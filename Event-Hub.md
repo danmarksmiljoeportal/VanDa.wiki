@@ -3,6 +3,8 @@ Measurements are provided through an [API](Hydro-API) and as a change feed throu
 
 This page describes the Event Hub.
 
+An event hub allows the caller to listen to changes in measurements.
+
 # Endpoint, Authentication & Authorization
 To get access to the event hub the following is needed
  - Endpoint URL of event hub
@@ -10,7 +12,7 @@ To get access to the event hub the following is needed
 Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
 # Retention
-Current retention time is 5 days which means that data is kept for 5 days on the eventhub
+Retention time is current 5 days, which means that data is kept for 5 days on the eventhub
 
 # Reading from the event hub
 Microsoft have excelent documentation on reading from an eventhub in many languages such as .NET, Python, Javascript and others.
