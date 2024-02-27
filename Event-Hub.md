@@ -12,7 +12,7 @@ To get access to the event hub the following is needed
 Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
 # Retention
-Retention time is current 5 days, which means that data is kept for 5 days on the eventhub
+Retention time is currently 5 days, which means that data is kept on the eventhub for 5 days after being published. This does not depend on the measurement date, but the creation date.
 
 # Reading from the event hub
 Microsoft have excelent documentation on reading from an eventhub in many languages such as .NET, Python, Javascript and others.
@@ -43,5 +43,11 @@ The events can be distuignished by the "EventType" property and consists of a su
 |reasonCodeSc | |x |x | | 
 
 The meaning of the individual properties can be found on the [API](Hydro-API) page.
+
+# Filtered data
+To avoid excessive amounts of date during datea migration, the following rules apply
+ - All deletes are published to the event hub
+ - All updated are published to the event hub
+ - New measurements are published to the event hub if the measurement date is less than 6 month ago.
 
 
