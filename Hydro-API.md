@@ -245,18 +245,20 @@ See a detailed description of this response object in `POST /measureemnts`.
 
 # Mapping Between Examination, Parameter, and Unit
 
-| ExaminationType (SC1101) | Parameter (SC1008)  | Unit (SC1009) |  Min   |  Max   | Decimals |
-|:------------------------:|:-------------------:|:-------------:|:------:|:------:|:--------:|
-|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  170   |    3     |
-|  Scale Pole Level (22)   | Water Level  (1233) |    cm (19)    | -1.500 | 10.000 |    1     |
-| Water Level (25)  | Water Level (1233)  |    cm (19)    | -1.500 | 10.000 |    1     |
-|     Water Flow (27)      |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |
-| Measured Water Flow (24) |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |
-| Oxygen (28) |  Oxygen (50)  |  mg/l (1)   |   0    |   -    |    1     |
-| Temperature (29) |  Temperature (1154)  |  Grader C (29)   |   -20    |   50    |    1     |
-| Groundwater Level (30) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |
-| Groundwater Level (31) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |
+| ExaminationType (SC1101) | Parameter (SC1008)  | Unit (SC1009) |  Min   |  Max   | Decimals<sup>1</sup> | Minimum Interval (minutes) <sup>2</sup> |
+|:------------------------:|:-------------------:|:-------------:|:------:|:------:|:--------:|:--------:|
+|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  170   |    3     | 5 |
+|  Scale Pole Level (22)   | Water Level  (1233) |    cm (19)    | -1.500 | 10.000 |    1     |5 |
+| Water Level (25)  | Water Level (1233)  |    cm (19)    | -1.500 | 10.000 |    1     |5 |
+|     Water Flow (27)      |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |5 |
+| Measured Water Flow (24) |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |5 |
+| Oxygen (28) |  Oxygen (50)  |  mg/l (1)   |   0    |   -    |    1     |60 |
+| Temperature (29) |  Temperature (1154)  |  Grader C (29)   |   -20    |   50    |    1     |60 |
+| Groundwater Level (30) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |5 |
+| Groundwater Level (31) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |5 |
 
+1) The API rounds to a number of decimals which depends on the examination type.
+2) Minumum interval between measurements to avoid excessive amounts of data.
 # Mapping Between Examination and Reason
 
 | Item | Reason | Elevation Level (21) | Scale Pole Level (22) | Measured Water Flow (24) | Water Level (25) | Waterflow (27) | Oxygen (28) | Temp<br>(29) | Groundwater Level Measured (30) | Groundwater Level (31) |
