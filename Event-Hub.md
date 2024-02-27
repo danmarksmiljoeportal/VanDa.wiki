@@ -9,6 +9,13 @@ To get access to the event hub the following is needed
  - An API key
 Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
+# Retention
+Current retention time is 5 days which means that data is kept for 5 days on the eventhub
+
+# Reading from the event hub
+Microsoft have excelent documentation on reading from an eventhub in many languages such as .NET, Python, Javascript and others.
+See [Quickstart: Send events to and receive events from Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-dotnet-standard-getstarted-send?tabs=passwordless%2Croles-azure-portal) for more information.
+
 # Events
 All events are in a single eventhub called 'measurements'.
 3 types of events exists
@@ -35,5 +42,4 @@ The events can be distuignished by the "EventType" property and consists of a su
 
 The meaning of the individual properties can be found on the [API](Hydro-API) page.
 
-# Retention
-Current retention time is 5 days which means that data is kept for 5 days on the eventhub
+
