@@ -12,14 +12,15 @@ To get access to the event hub the following is needed
 Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
 # Retention
-Retention time is currently 5 days, which means that data is kept on the eventhub for 5 days after being published. This does not depend on the measurement date, but the creation date.
+Retention time is currently 5 days, which means that data is kept on the event hub for 5 days after being published. This does not depend on the measurement date, but the creation date.
 
 # Reading from the event hub
-Microsoft have excelent documentation on reading from an eventhub in many languages such as .NET, Python, Javascript and others.
+Microsoft has excelent documentation on reading from an event hub in many languages such as .NET, Python, Javascript and others.
 See [Quickstart: Send events to and receive events from Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-dotnet-standard-getstarted-send?tabs=passwordless%2Croles-azure-portal) for more information.
 
 # Events
-All events are published on a single eventhub called 'measurements'.
+All events are published on a single eventhub called 'measurements'
+.
 3 types of events exists
  - Measurement Added
  - Measurement Value Changed
