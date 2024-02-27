@@ -7,7 +7,7 @@ This page describes the Event Hub.
 To get access to the event hub the following is needed
  - Endpoint URL of event hub
  - An API key
-Contact (DMP Support)(mailto:support@miljoeportal.dk) for further details.
+Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
 # Events
 All events are in a single eventhub called 'measurements'.
