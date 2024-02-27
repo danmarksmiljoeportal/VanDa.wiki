@@ -7,8 +7,8 @@ An event hub allows the caller to listen to additions, deletions and changes of 
 
 # Endpoint, Authentication & Authorization
 To get access to the event hub the following is needed
- - Endpoint URL of event hub
- - An API key
+ - Endpoint URL of the event hub
+ - An access key.
 Contact [DMP Support](mailto:support@miljoeportal.dk) for further details.
 
 # Retention
