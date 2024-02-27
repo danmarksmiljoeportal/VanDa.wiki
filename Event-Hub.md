@@ -17,7 +17,7 @@ Microsoft have excelent documentation on reading from an eventhub in many langua
 See [Quickstart: Send events to and receive events from Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-dotnet-standard-getstarted-send?tabs=passwordless%2Croles-azure-portal) for more information.
 
 # Events
-All events are in a single eventhub called 'measurements'.
+All events are published on a single eventhub called 'measurements'.
 3 types of events exists
  - Measurement Added
  - Measurement Value Changed
