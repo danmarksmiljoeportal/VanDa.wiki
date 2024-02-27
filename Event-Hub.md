@@ -1,29 +1,39 @@
 # Overview
-
-Measurements are provided through an [API](Hydro-API) and as data streamed through an Event Hub.
+Measurements are provided through an [API](Hydro-API) and as a change feed through an Event Hub.
 
 This page describes the Event Hub.
 
 # Endpoint, Authentication & Authorization
-To get Access to the event hub the following is needed
- - Endpoint URL
+To get access to the event hub the following is needed
+ - Endpoint URL of event hub
  - An API key
 Contact (DMP Support)(mailto:support@miljoeportal.dk) for further details.
 
 # Events
+All events are in a single eventhub called 'measurements'.
+3 types of events exists
+ - Measurement Added
+ - Measurement Value Changed
+ - Measurment Deleted
 
-| Property | Meaning / Type || MeasurementAdded | MeasurementValueChanged | MeasurementDeleted |
-|:---------:|:------:|:------:|:-------------:|:------:|:------:|
-| stationId |   |   |x|x |x|
-|operatorStationId | |   |x|x |x|
-|measurementPointNumber |   |   |x|x |x|  
-|examinationTypeSc | Stancode|     |x|x |x|
-|measurementDateTime | DateTimeOffset of the measurement  |  |x |x |x | 
-|loggerId |   | |x | |   
-|parameterSc | Stancode of parameter  |  |x | | 
-|unitSc | Stancode of unit  |  |x | | 
-|formulaId | string  |  |x | | |  
-|result | float  |  |x |x |  | 
-|reasonCodeSc | Stancode of reason/method | |x |x | | 
+The events can be distuignished by the "EventType" property and consists of a subset of the following properties
 
+| Property | | Measurement Added | Measurement Value Changed | Measurement Deleted |
+|:---------:|:------:|:-------------:|:------:|:------:|
+| EventType | | "MeasurementAdded"  | "MeasurementValueChanged" | "MeasurementDeleted" |
+| stationId |      |x|x |x|
+|operatorStationId |    |x|x |x|
+|measurementPointNumber    |   |x|x |x|  
+|examinationTypeSc | |x|x |x|
+|measurementDateTime | |x |x |x | 
+|loggerId |   |x | |   
+|parameterSc |   |x | | 
+|unitSc |   |x | | 
+|formulaId | |x | | |  
+|result | |x |x |  | 
+|reasonCodeSc | |x |x | | 
 
+The meaning of the individual properties can be found on the [API](Hydro-API) page.
+
+# Retention
+Current retention time is 5 days which means that data is kept for 5 days on the eventhub
