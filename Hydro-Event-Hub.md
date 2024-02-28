@@ -47,8 +47,8 @@ The meaning of the individual properties can be found on the [API](Hydro-API) pa
 
 # Filtered data
 To avoid excessive amounts of date during datea migration, the following rules apply
- - All deletes are published to the event hub
- - All updated are published to the event hub
  - New measurements are published to the event hub if the measurement date is less than 180 days ago. This is around 6 months.
+ - All deletes of measurements are published to the event hub - independent of the measurement date.
+ - All updates of measurements are published to the event hub - independent of the measurement date.
 
 
