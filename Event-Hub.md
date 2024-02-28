@@ -23,8 +23,8 @@ All events are published on a single eventhub called 'measurements'
 .
 3 types of events exists
  - Measurement Added
- - Measurement Value Changed
- - Measurment Deleted
+ - Measurement Updated
+ - Measurement Deleted
 
 The events can be distuignished by the "EventType" property and consists of a subset of the following properties
 
