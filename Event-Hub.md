@@ -28,9 +28,9 @@ All events are published on a single eventhub called 'measurements'
 
 The events can be distuignished by the "EventType" property and consists of a subset of the following properties
 
-| Property | | Measurement Added | Measurement Value Changed | Measurement Deleted |
+| Property | | Measurement Added | Measurement Updated | Measurement Deleted |
 |:---------:|:------:|:-------------:|:------:|:------:|
-| EventType | | "MeasurementAdded"  | "MeasurementValueChanged" | "MeasurementDeleted" |
+| EventType | | "MeasurementAdded"  | "MeasurementUpdated" | "MeasurementDeleted" |
 | stationId |      |x|x |x|
 |operatorStationId |    |x|x |x|
 |measurementPointNumber    |   |x|x |x|  
