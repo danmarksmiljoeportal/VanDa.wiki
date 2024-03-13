@@ -258,7 +258,7 @@ See a detailed description of this response object in `POST /measureemnts`.
 | Groundwater Level (31) |  Water Level (1233)  |  m (63)   |   -5    |   150    |    3     |5 |
 
 1) The API rounds to a number of decimals which depends on the examination type.
-2) Minumum interval between measurements to avoid excessive amounts of data.
+2) Minimum interval between measurements to avoid excessive amounts of data.
 # Mapping Between Examination and Reason
 
 | Item | Reason | Elevation Level (21) | Scale Pole Level (22) | Measured Water Flow (24) | Water Level (25) | Waterflow (27) | Oxygen (28) | Temp<br>(29) | Groundwater Level Measured (30) | Groundwater Level (31) |
