@@ -143,7 +143,7 @@ Measuremenst are added to a station with the following request object.
 
 **transactionBased** determines how a batch should be comitted. Individually (false) or together (true). If creating 10 measurements, setting transactionBased=true, and one measurement in the batch cannot commit, then the whole batch is rejected. Setting transactionBased=false, and only the single measurement is rejected.
 
-**measurements** a list of `Measurement` to create.
+**measurements** a list of `Measurement` to create. Currrently, there is a limit 1000 measurements in a single request to ensure performance.
    - **measurementDateTime** the date and time of the measurement. Must be provided as a datetime offset. Must be defined without second component as an UTC timestamp in the RFC 3339 date+time format. For example '2023-09-21T14:34Z'
    - **result** the date and time of the measurement. Must be provided as a datetime offset.
    - **reasonCodeSc** stancode list SC1188 item reference to the `Activity` this `Result` relates to. Valid options, depend on the type of `Examination`. See later section.
