@@ -40,6 +40,19 @@ Accepted roles
 
 # Use Cases
 
+The Swagger endpoint describes the purpose of each methods in the Hydro API. The following details specific, common use cases for the Hydro API.
+
+## Get a List of Existng Stations
+
+**Required Roles** None
+
+
+## Set Station Active Or Inactive
+
+**Required Roles** `miljoe_svf_station_admin` or `miljoe_svf_admin`
+
+
+
 # Errors
 
 # Defined Concepts
