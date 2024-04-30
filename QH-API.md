@@ -21,7 +21,7 @@ The following claims are necessary, to authenticate and authorize with the QH AP
 | vat | The organizational context |
 | role | User authorization |
 
-Accepted roles
+## Accepted roles
 
 | Role                     | Who                                               | Description                              |
 |:-------------------------|:--------------------------------------------------|------------------------------------------|
@@ -46,6 +46,9 @@ The Swagger endpoint describes the purpose of each methods in the Hydro API. The
 
 **Required Roles** None
 
+### Request 
+
+### Response
 
 ## Set Station Active Or Inactive
 
@@ -56,3 +59,11 @@ The Swagger endpoint describes the purpose of each methods in the Hydro API. The
 # Errors
 
 # Defined Concepts
+
+**Station** An observable location. A `Station` has a geographic location (x and y coordinate), and one or two `Measurement Points` where `Measurements` are taken.
+
+**QH Equation**
+
+**QH Time Segment**
+
+**QH Curve**
