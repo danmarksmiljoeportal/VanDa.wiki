@@ -61,6 +61,9 @@ Water flow is only calculated for active stations. Setting a station active or i
 This is usefull to take a `station` "out of service" for a limited time period, or while QH Equations are being prepared for that station, and are not yet ready.
 
 ## Update QH Equations for Multiple Stations
+
+**Required Roles** `miljoe_svf_qh_write`
+
 It is possible to batch update `QH Equations` on multiple `stations` using `POST/DELETE /qh-equations/stations`
 
 This can be used to update (add, change) and delete all `QH Equations` that are registered in one API call.
@@ -70,6 +73,8 @@ It is not possible to update individual attributes. An update is performed by ad
 If a batch operation fails, the system is left in the same state it was, before the batch operation. nothing is comitted to the database, and all changes are rolled back.
 
 ## Update QH Equations for A Single Station
+
+**Required Roles** `miljoe_svf_qh_write`
 
 Convinience methods exist for updating `QH Equations` a single `station` using `POST/
 DELETE /qh-equations/stations/{stationNumber}`
