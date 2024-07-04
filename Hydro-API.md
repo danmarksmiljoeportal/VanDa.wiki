@@ -281,6 +281,7 @@ See a detailed description of this response object in `POST /measureemnts`.
 | 15 | Fløjte |  |  |  |  |  | X | X | X | X |
 | 16 | Manometer |  |  |  |  |  | X | X | X | X |
 | 17 | Nedstik |  |  |  |  |  | X | X | X | X |
+| 18 | Nyt fixpunkt |  |  |  |  |  |  |  |  |  |
 
 
 # Defined Concepts
