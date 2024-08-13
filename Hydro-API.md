@@ -247,7 +247,7 @@ See a detailed description of this response object in `POST /measureemnts`.
 
 | ExaminationType (SC1101) | Parameter (SC1008)  | Unit (SC1009) |  Min   |  Max   | Decimals<sup>1</sup> | Minimum Interval (minutes) <sup>2</sup> |
 |:------------------------:|:-------------------:|:-------------:|:------:|:------:|:--------:|:--------:|
-|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  170   |    3     | 5 |
+|   Elevation Level (21)   |        (439)        |    m (63)     |  -15   |  170   |    1     | 5 |
 |  Scale Pole Level (22)   | Water Level  (1233) |    cm (19)    | -1.500 | 10.000 |    1     |5 |
 | Water Level (25)  | Water Level (1233)  |    cm (19)    | -1.500 | 10.000 |    1     |5 |
 |     Water Flow (27)      |  Water Flow (1155)  |  l/sek (55)   |   -    |   -    |    1     |5 |
