@@ -145,7 +145,7 @@ Measuremenst are added to a station with the following request object.
 
 **measurements** a list of `Measurement` to create. Currrently, there is a limit 1000 measurements in a single request to ensure performance.
    - **measurementDateTime** the date and time of the measurement. Must be provided as a datetime offset. Must be defined without second component as an UTC timestamp in the RFC 3339 date+time format. For example '2023-09-21T14:34Z'
-   - **result** the date and time of the measurement. Must be provided as a datetime offset.
+   - **result** value. Note that result values are rounded to a number of decimals, when they are stored. The number of decimals depend on the examination type.
    - **reasonCodeSc** stancode list SC1188 item reference to the `Activity` this `Result` relates to. Valid options, depend on the type of `Examination`. See later section.
 
 ### Response
