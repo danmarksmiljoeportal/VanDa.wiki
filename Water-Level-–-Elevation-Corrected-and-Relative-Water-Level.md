@@ -17,6 +17,15 @@ _Below is Swagger, where the API can return both Result and ResultElevationCorre
 
 ![image](https://github.com/user-attachments/assets/2feaea54-b031-459d-8f89-ed1fff8c0a20)
 
+As shown above, no elevation-corrected Water Level is calculated if there is no prior elevation setting. On January 15, an elevation setting is made, and from this point onwards, the elevation-corrected Water Level is calculated.
+
+# Elevation Control
+If, in our previous example, an elevation control is later performed, resulting in a new elevation setting, the elevation-corrected water level is calculated as a linear interpolation between the two elevation settings.
+
+**_Below is an example of how the elevation-corrected water level is calculated when a later elevation control is performed:_**
+
+![image](https://github.com/user-attachments/assets/50de62b0-ee31-404a-a293-f235c6db93bd)
+
 The elevation setting reported for February 15 must have a cause code = 3 (elevation control, reasoncode=3), so the elevation-corrected water level for February 1 is calculated as a linear interpolation.
 
 # New Benchmark
