@@ -273,10 +273,10 @@ See a detailed description of this response object in `POST /measureemnts`.
 | 7 | Vademåling |  |  | X |  |  | X | X |  |  |
 | 8 | Dronebåd |  |  | X |  |  | X | X |  |  |
 | 9 | Opspænding |  |  | X |  |  | X | X |  |  |
-| 10 | Litermål |  |  |  |  |  | X | X |  |  |
-| 11 | Skønnet vandføring |  |  |  |  |  | X | X |  |  |
-| 12 | Section by section |  |  |  |  |  | X | X |  |  |
-| 13 | Rørmåling |  |  |  |  |  | X | X |  |  |
+| 10 | Litermål |  |  | X |  |  | X | X |  |  |
+| 11 | Skønnet vandføring |  |  | X |  |  | X | X |  |  |
+| 12 | Section by section |  |  | X |  |  | X | X |  |  |
+| 13 | Rørmåling |  |  |X  |  |  | X | X |  |  |
 | 14 | Flyder |  |  |  |  |  | X | X | X | X |
 | 15 | Fløjte |  |  |  |  |  | X | X | X | X |
 | 16 | Manometer |  |  |  |  |  | X | X | X | X |
