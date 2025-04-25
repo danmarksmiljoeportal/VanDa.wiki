@@ -281,7 +281,7 @@ See a detailed description of this response object in `POST /measureemnts`.
 | 15 | Fløjte |  |  |  |  |  | X | X | X | X |
 | 16 | Manometer |  |  |  |  |  | X | X | X | X |
 | 17 | Nedstik |  |  |  |  |  | X | X | X | X |
-| 18 | Nyt fixpunkt |  |  |  |  |  |  |  |  |  |
+| 18 | Nyt fixpunkt |  |  |  |  |  |  |  | X |  |
 | 19 | Årsbearbejdning |  |  |  |  | X |  |  |  |  |
 | 20 | Model nowcast |  |  |  |  | X |  |  |  |  |
 | 21 | Foreløbig beregning |  |  |  |  | X |  |  |  |  |
