@@ -28,8 +28,8 @@ All events are published on a single eventhub called 'measurements'
 
 The events can be distuignished by the "EventType" property and consists of a subset of the following properties
 
-| Property | Type | Measurement Added | Measurement Updated | Measurement Deleted |
-|:---------:|:------:|:-------------:|:------:|:------:|
+| Property | Type | Measurement Added | Measurement Updated | Measurement Deleted | Comment|
+|:---------|:------|:-------------:|:------:|:------:|:------|
 | EventType | string | "MeasurementAdded"  | "MeasurementUpdated" | "MeasurementDeleted" |
 | stationId | string     |x|x |x|
 |operatorStationId | string   |x|x |x|
@@ -40,6 +40,7 @@ The events can be distuignished by the "EventType" property and consists of a su
 |parameterSc | bigint  |x | | 
 |unitSc | bigint  |x | | 
 |formulaId |string |x | | |  
+|depthM | ?float | x | x | | Depth of measurement in Meters. Is nullable. Is added 18 Dec 2025.
 |result |float |x |x |  | 
 |reasonCodeSc |bigint |x |x | | 
 
