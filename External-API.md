@@ -256,7 +256,7 @@ A `Facility` of type Storage on Land (SC1002:40) with one `Measurement Point` of
 **measurementPoints** is optional and holds at most 1000 `Measurement Points`. The `Facility` and its `Measurement Points` are created all or nothing: if one `Measurement Point` is invalid, nothing is saved. After the `Facility` is created, its `Measurement Points` are managed one at a time, see [Add, Update and Remove Measurement Points](#add-update-and-remove-measurement-points).
 
    - **type** decides which attributes of the `Measurement Point` may and must be sent. See [CEF 5.3.2](https://github.com/danmarksmiljoeportal/common-exchange-format/blob/master/Common-Exchange-Format-Places.md#532-measurement-point-specializations) and the schema `CreateMeasurementPoint` in Swagger. The types that are allowed depend on the type of `Facility`, see [CEF 5.3.8](https://github.com/danmarksmiljoeportal/common-exchange-format/blob/master/Common-Exchange-Format-Places.md#538-allowed-measurement-point-types-per-facility-type). The type cannot be changed later.
-   - **subtype** The subtypes that are allowed depend on the type of `Measurement Point`, see [CEF 5.3.9](https://github.com/danmarksmiljoeportal/common-exchange-format/blob/master/Common-Exchange-Format-Places.md#539-allowed-subtypes-per-measurement-point-type), and on the type of `Facility`.
+   - **subtype** The subtypes that are allowed depend on the type of `Measurement Point`, see [CEF 5.3.9](https://github.com/danmarksmiljoeportal/common-exchange-format/blob/master/Common-Exchange-Format-Places.md#539-allowed-subtypes-per-measurement-point-type).
    - **active** states if the `Measurement Point` is active. It is sent on both create and update.
 
 A new `Facility` is always active. The `Collection` is not part of the request; the `Facility` is linked afterwards.
@@ -674,7 +674,7 @@ CEF defines the logical model. The Swagger schemas and the GraphQL schema define
 | Organization (`Owner`) | The Vat as a string, in an attribute ending in `Vat`: `"collectionOwnerVat": "DK12345678"`. The Vat is the CVR number with `DK` prepended, in upper case. | Object without the `Vat` ending: `collectionOwner { vat name }` |
 | Real estate (`Owner`) | The BFE number as a string, in `suppliedProperties` | The BFE number as a string |
 | `Address` | `addressId`, the id of the access address (adgangsadresse) in DAR, the Danish address register | `address { darAddressId darHouseNumberId fullText }` |
-| `Location` | Object: `{ "epsg": 25832, "x": 552345.12, "y": 6312345.34, "coordinateMethod": { "scList": 1199, "scCode": 16 } }` | Same object |
+| `Location` | Object: `{ "epsg": 25832, "x": 552345.12, "y": 6312345.34, "coordinateMethod": { "scList": 1199, "scCode": 16 } }`. `coordinateMethod` accepts the codes 1, 2, 3, 5, 6, 8, 15, 16, 17 and 18 on stancode list 1199 only. The optional `horizontalPrecisionM` is a number: `"horizontalPrecisionM": 0.05`. It is not used on a `Collection`. | Same object |
 | `Kote` | Object: `{ "measurementM": 12.345, "date": "2026-11-02T14:34Z" }` | Same object |
 | `Polygon`, `MultiPolygon`, `MultiLineString` | WKT as a string in `extent` or `lines`: `"POLYGON((552341 6312340, 552351 6312340, 552351 6312350, 552341 6312350, 552341 6312340))"` | WKT as a string |
 | `DateTime` | UTC timestamp in the RFC 3339 date+time format without seconds: `2026-11-02T14:34Z`. This is narrower than CEF. An attribute that holds a date only uses the same format: `2026-11-02T00:00Z`. | UTC timestamp in the RFC 3339 date+time format |
