@@ -689,7 +689,6 @@ An attribute has the name it has in CEF, starting with a lower-case letter, e.g.
 | An organization, e.g. `CollectionOwner` and `Authority` | The name ends in `Vat` on write: `collectionOwnerVat`, `authorityVat` |
 | `Established`, `Decommissioned` | `establishedDate`, `decommissionedDate` |
 | `ProjectType` as text, on a `Collection` of type Topical Collections (SC1191:8) | `projectTypeText` |
-| `Material` | `storageMaterial` |
 | `DARid` | `addressId` |
 | `LinkToJAR` | `linkToJar` |
 
