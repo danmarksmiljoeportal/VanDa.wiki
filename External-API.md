@@ -224,7 +224,8 @@ A `Facility` of type Storage on Land (SC1002:40) with one `Measurement Point` of
     "epsg": 25832,
     "x": 552346.10,
     "y": 6312344.80,
-    "coordinateMethod": { "scList": 1199, "scCode": 16 }
+    "coordinateMethod": { "scList": 1199, "scCode": 16 },
+    "horizontalPrecisionM": 10
   },
   "addressId": "0a3f50a0-1234-4f2e-9a1b-2c3d4e5f6a7b",
   "cadastre": "12a",
@@ -241,7 +242,8 @@ A `Facility` of type Storage on Land (SC1002:40) with one `Measurement Point` of
         "epsg": 25832,
         "x": 552346.10,
         "y": 6312344.80,
-        "coordinateMethod": { "scList": 1199, "scCode": 16 }
+        "coordinateMethod": { "scList": 1199, "scCode": 16 },
+        "horizontalPrecisionM": 10
       },
       "referenceLevel": { "measurementM": 12.345, "date": "2026-11-02T14:34Z" }
     }
@@ -395,7 +397,8 @@ A `Measurement Point` of type Area (SC1195:5) is created with the following requ
     "epsg": 25832,
     "x": 552346.00,
     "y": 6312345.00,
-    "coordinateMethod": { "scList": 1199, "scCode": 16 }
+    "coordinateMethod": { "scList": 1199, "scCode": 16 },
+    "horizontalPrecisionM": 10
   },
   "extent": "POLYGON((552341 6312340, 552351 6312340, 552351 6312350, 552341 6312350, 552341 6312340))"
 }
